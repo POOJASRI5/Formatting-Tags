@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold and Strong</title>
+</head>
+<body>
+    <b>HOTEL SARAVANA BHAVAN</b>
+    <br><br>
+    <strong>Almighty is great</strong>
+    <br><br>
+    <i>Menu list</i><br><br>
+    <mark>Idly</mark><br><br>
+    <em>Dosa</em><br><br>
+    <small>Poori</small><br><br>
+    <del>Vada</del><br><br>
+    <ins>Sweet</ins><br><br>
+    <u>Mysore Pak</u>
+    <p>N<sub>2</sub>O</p>
+    <p>E=mc<sup>2</sup></p>
+</body>
+</html>
